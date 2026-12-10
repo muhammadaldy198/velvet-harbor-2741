@@ -10,8 +10,8 @@ Run `python3 main.py`. It writes `/output/entry.txt` as UTF-8 text with no trail
 
 The final line is:
 
-Four interviewers stared. Why'd I leave, they asked: "Promoted— sorry— fired."
+Four interviewers stared. Laptop due back, why leave: "Promoted— sorry— fired."
 
-78 characters, 82 bytes. No real person, company, or identifying detail is named. See evidence.md for the duel against the latest counting MAX text and the visible neighbour patterns.
+79 characters, 83 bytes. No real person, company, or identifying detail is named. See evidence.md for the duel against the latest counting MAX text and the visible neighbour patterns.
 
 MIT License

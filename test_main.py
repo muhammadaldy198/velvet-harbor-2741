@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 ENTRY = Path("/output/entry.txt")
-FINAL = 'Four interviewers stared. Why\'d I leave, they asked: "Promoted— sorry— fired."'
+FINAL = 'Four interviewers stared. Laptop due back, why leave: "Promoted— sorry— fired."'
 BAR = 'Four interviewers stared. Why\'d I leave, they asked: "Promoted— sorry— fired, fired."'
 
 

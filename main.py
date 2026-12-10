@@ -2,9 +2,10 @@
 from pathlib import Path
 
 # Gate (RULES verbatim): /output/entry.txt UTF-8, 1-140 chars, one line.
-# Revised after RED run + cold read: drop the written echo ", fired" so the
-# single interrupted correction reads spoken; pivot stays last, shorter wins.
-LINE = 'Four interviewers stared. Why\'d I leave, they asked: "Promoted— sorry— fired."'
+# Revised after RED run + cold read: laptop-return detail makes
+# what-happened and what-speaker-wanted visible (criterion 2, first
+# differing); drop the written echo ", fired"; pivot last, shorter, spoken.
+LINE = 'Four interviewers stared. Laptop due back, why leave: "Promoted— sorry— fired."'
 
 
 def main() -> None:
